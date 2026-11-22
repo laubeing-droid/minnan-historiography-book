@@ -1,0 +1,188 @@
+{
+  "analysis": "retrospective_ordered_one_step_expanding_origin",
+  "source": "1935 Fujian foreign trade statistics, Table I 24, printed p.60",
+  "input": "reported_tons; no imputation or scaling; no parameter selection",
+  "units": "vessel tons",
+  "main_window": "1924–1931",
+  "sensitivity_window": "1924–1933",
+  "summary": {
+    "1924–1931": {
+      "n": 8,
+      "mae_tons": {
+        "last_value": 395971.5,
+        "drift": 374366.34,
+        "diff_ar1_conditional_ols": 430643.02
+      }
+    },
+    "1924–1933": {
+      "n": 10,
+      "mae_tons": {
+        "last_value": 406286.7,
+        "drift": 409751.12,
+        "diff_ar1_conditional_ols": 455851.85
+      }
+    }
+  },
+  "forecasts": [
+    {
+      "origin_year": 1923,
+      "target_year": 1924,
+      "training_observations": 25,
+      "reported_tons": 3777086,
+      "forecast_tons": {
+        "last_value": 3497328,
+        "drift": 3562387.75,
+        "diff_ar1_conditional_ols": 3592684.524838
+      },
+      "absolute_error_tons": {
+        "last_value": 279758,
+        "drift": 214698.25,
+        "diff_ar1_conditional_ols": 184401.475162
+      }
+    },
+    {
+      "origin_year": 1924,
+      "target_year": 1925,
+      "training_observations": 26,
+      "reported_tons": 3789636,
+      "forecast_tons": {
+        "last_value": 3777086,
+        "drift": 3850733.68,
+        "diff_ar1_conditional_ols": 3929492.534072
+      },
+      "absolute_error_tons": {
+        "last_value": 12550,
+        "drift": 61097.68,
+        "diff_ar1_conditional_ols": 139856.534072
+      }
+    },
+    {
+      "origin_year": 1925,
+      "target_year": 1926,
+      "training_observations": 27,
+      "reported_tons": 5064221,
+      "forecast_tons": {
+        "last_value": 3789636,
+        "drift": 3860933.769231,
+        "diff_ar1_conditional_ols": 3838844.430504
+      },
+      "absolute_error_tons": {
+        "last_value": 1274585,
+        "drift": 1203287.230769,
+        "diff_ar1_conditional_ols": 1225376.569496
+      }
+    },
+    {
+      "origin_year": 1926,
+      "target_year": 1927,
+      "training_observations": 28,
+      "reported_tons": 4659414,
+      "forecast_tons": {
+        "last_value": 5064221,
+        "drift": 5180084.962963,
+        "diff_ar1_conditional_ols": 5544039.726321
+      },
+      "absolute_error_tons": {
+        "last_value": 404807,
+        "drift": 520670.962963,
+        "diff_ar1_conditional_ols": 884625.726321
+      }
+    },
+    {
+      "origin_year": 1927,
+      "target_year": 1928,
+      "training_observations": 29,
+      "reported_tons": 5030464,
+      "forecast_tons": {
+        "last_value": 4659414,
+        "drift": 4756682.571429,
+        "diff_ar1_conditional_ols": 4785620.835503
+      },
+      "absolute_error_tons": {
+        "last_value": 371050,
+        "drift": 273781.428571,
+        "diff_ar1_conditional_ols": 244843.164497
+      }
+    },
+    {
+      "origin_year": 1928,
+      "target_year": 1929,
+      "training_observations": 30,
+      "reported_tons": 5541144,
+      "forecast_tons": {
+        "last_value": 5030464,
+        "drift": 5137173.310345,
+        "diff_ar1_conditional_ols": 5112041.509135
+      },
+      "absolute_error_tons": {
+        "last_value": 510680,
+        "drift": 403970.689655,
+        "diff_ar1_conditional_ols": 429102.490865
+      }
+    },
+    {
+      "origin_year": 1929,
+      "target_year": 1930,
+      "training_observations": 31,
+      "reported_tons": 5756875,
+      "forecast_tons": {
+        "last_value": 5541144,
+        "drift": 5661319,
+        "diff_ar1_conditional_ols": 5638651.839449
+      },
+      "absolute_error_tons": {
+        "last_value": 215731,
+        "drift": 95556,
+        "diff_ar1_conditional_ols": 118223.160551
+      }
+    },
+    {
+      "origin_year": 1930,
+      "target_year": 1931,
+      "training_observations": 32,
+      "reported_tons": 5658264,
+      "forecast_tons": {
+        "last_value": 5756875,
+        "drift": 5880132.451613,
+        "diff_ar1_conditional_ols": 5876979.06902
+      },
+      "absolute_error_tons": {
+        "last_value": 98611,
+        "drift": 221868.451613,
+        "diff_ar1_conditional_ols": 218715.06902
+      }
+    },
+    {
+      "origin_year": 1931,
+      "target_year": 1932,
+      "training_observations": 33,
+      "reported_tons": 4944223,
+      "forecast_tons": {
+        "last_value": 5658264,
+        "drift": 5774588.0625,
+        "diff_ar1_conditional_ols": 5786816.745107
+      },
+      "absolute_error_tons": {
+        "last_value": 714041,
+        "drift": 830365.0625,
+        "diff_ar1_conditional_ols": 842593.745107
+      }
+    },
+    {
+      "origin_year": 1932,
+      "target_year": 1933,
+      "training_observations": 34,
+      "reported_tons": 4763169,
+      "forecast_tons": {
+        "last_value": 4944223,
+        "drift": 5035384.484848,
+        "diff_ar1_conditional_ols": 5033949.612177
+      },
+      "absolute_error_tons": {
+        "last_value": 181054,
+        "drift": 272215.484848,
+        "diff_ar1_conditional_ols": 270780.612177
+      }
+    }
+  ]
+}

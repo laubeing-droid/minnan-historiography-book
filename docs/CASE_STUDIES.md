@@ -7,7 +7,7 @@
 |问题与文献|[第1章](../manuscript/正文/ch01.md)、[第2章](../manuscript/正文/ch02.md)、[第3章](../manuscript/正文/ch03.md)、[第4章](../manuscript/正文/ch04.md)|对象界定、检索范围、竞争解释|检索到的材料就是完整文献世界|
 |知识库到文本任务|[第5章](../manuscript/正文/ch05.md)至[第10章](../manuscript/正文/ch10.md)|出处组织、切分、检索与文本评估|相似向量或流畅回答就是历史同一性|
 |视觉材料|[第11章](../manuscript/正文/ch11.md)|分类、检测、分割与指标边界|模型类别即文物的历史身份|
-|时间序列|[第12章材料](../manuscript/附件/ch12/README.md)、[第13章正文](../manuscript/正文/ch13.md)|可用时间、缺失、窗口与基线|预测准确即解释了历史原因|
+|时间序列|[第12章材料](../manuscript/附件/ch12/README.md)、[第13章正文](../manuscript/正文/ch13.md)、[厦门海关实做记录](../chapters/ch13/results/amoy_tonnage_backtest.json)|可用时间、缺失、窗口与基线|预测准确即解释了历史原因|
 |空间过程|[第14章](../manuscript/正文/ch14.md)、[第15章](../manuscript/正文/ch15.md)|历史地名、时期、尺度与区域比较|地图上的聚集即同一个社会机制|
 |社会关系|[第16章材料](../manuscript/附件/ch16/README.md)、[第17章材料](../manuscript/附件/ch17/README.md)|证据建边、消歧、结构与解释|中心性就是权力或社会声望|
 |共同研究到写作|[第18章](../manuscript/正文/ch18.md)至[第21章](../manuscript/正文/ch21.md)|分工、异常交接、主张证据与审读|多人或多模型一致就是独立验证|
